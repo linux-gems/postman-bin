@@ -4,7 +4,7 @@
 # Contributor: Juan Francisco Miranda <aurarchlinux.sleek355 at passfwd dot com>
 
 pkgname=postman-bin
-pkgver=12.40.4
+pkgver=12.42.3
 pkgrel=1
 pkgdesc="Build, test, and document your APIs faster"
 provides=('postman')
@@ -13,15 +13,15 @@ arch=('x86_64' 'aarch64')
 url="https://www.getpostman.com"
 options=(!strip)
 license=('custom')
-depends=('libcups' 'systemd-libs' 'libxfixes' 'libx11' 'cairo' 'nspr' 'hicolor-icon-theme' 'bash' 'at-spi2-core' 'expat' 'libxkbcommon' 'glib2' 'pango' 'libxcomposite' 'mesa' 'nss' 'gcc-libs' 'gtk3' 'libxrandr' 'libdrm' 'libxcb' 'libxext' 'alsa-lib' 'libxdamage' 'dbus' 'libsecret' 'glibc')
+depends=('glibc' 'libgcc' 'bash' 'libcups' 'systemd-libs' 'libxfixes' 'libx11' 'libxcb' 'libxext' 'libxdamage' 'cairo' 'nspr' 'at-spi2-core' 'expat' 'libxkbcommon' 'glib2' 'pango' 'libxcomposite' 'mesa' 'nss' 'gtk3' 'libxrandr' 'libdrm' 'alsa-lib' 'dbus' 'libsecret' 'hicolor-icon-theme')
 
 source=("postman.desktop")
 source_x86_64=("postman-${pkgver}-linux-${arch[0]}.tar.gz::https://dl.pstmn.io/download/version/${pkgver}/linux64")
 source_aarch64=("postman-${pkgver}-linux-${arch[1]}.tar.gz::https://dl.pstmn.io/download/version/${pkgver}/linux_arm64")
 
 sha256sums=('d87542ac18455ff341da7c5efd01db96a01f659b1bf546840aa4ac8bd085802d')
-sha256sums_x86_64=('29962061a4823dd8c81601c17030c91509951fa1be4ed4879357dfa2b4b61470')
-sha256sums_aarch64=('3848b98810618a60c9fb7187c182dc47c0bd7d60d903b46b33500db9726739e2')
+sha256sums_x86_64=('3bd63d88a725eef8aa7a9ffde339da18a3af4905ae675eed4eb34deb20d94534')
+sha256sums_aarch64=('8c2baf68c5ef5fb23ded6d5156af22bb3ec586b984637d7e539b780cfb9431de')
 
 package() {
   install -dm755 "${pkgdir}/opt/"
